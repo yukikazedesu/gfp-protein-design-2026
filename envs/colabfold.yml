@@ -1,0 +1,10 @@
+name: colabfold
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+      - colabfold==1.6.1
+
+# GPU-enabled JAX must match the host CUDA driver; install it for the target host.

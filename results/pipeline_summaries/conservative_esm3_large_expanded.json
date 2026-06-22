@@ -1,0 +1,12 @@
+{
+  "rosetta_remaining": {
+    "rows": 250,
+    "mutation_level_api_calls": 680,
+    "output_csv": "finale/esm-large/expanded/rosetta_remaining/rosetta_remaining_candidates.csv"
+  },
+  "foldx2800": {
+    "rows": 2800,
+    "mutation_level_api_calls": 7709,
+    "output_csv": "finale/esm-large/expanded/foldx2800/foldx2800_candidates.csv"
+  }
+}

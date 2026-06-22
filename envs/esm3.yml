@@ -1,0 +1,16 @@
+name: esm3_7b
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - esm==3.3.0
+      - accelerate==1.13.0
+      - biopython==1.87
+      - joblib==1.5.3
+      - numpy==2.4.4
+      - optuna==4.8.0
+      - pandas==3.0.2
+      - scikit-learn==1.8.0
+      - torch==2.10.0

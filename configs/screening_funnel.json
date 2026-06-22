@@ -1,0 +1,11 @@
+{
+  "early_all_candidate_scores": ["MLP full", "MLP selected", "ESM3-small", "ProteinMPNN score-only"],
+  "single_double_only_score": "ThermoMPNN-D",
+  "expensive_stages": ["FoldX BuildModel", "ESM3-large combo logits", "Rosetta cartesian_ddG", "ColabFold"],
+  "routes": {
+    "conservative": {"initial_unique": 86258, "foldx": 2800, "rosetta": 400, "esm3_large_initial": 150, "esm3_large_expanded": 2800, "colabfold": 60, "final": 2},
+    "complement": {"initial_unique": 14249, "esm3_large": 5000, "foldx": 1500, "rosetta": 200, "colabfold": 50, "final": 2},
+    "radical_A": {"initial_unique": 67823, "foldx_and_esm3_large": 3000, "rosetta": 500, "colabfold": 100, "final": 2}
+  },
+  "score_fusion": "Convert heterogeneous metrics to within-pool ranks/percentiles, apply route-specific weights and hard filters, then enforce source/patch/mutation-count diversity."
+}

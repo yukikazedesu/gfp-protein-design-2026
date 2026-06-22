@@ -1,0 +1,45 @@
+{
+  "input_rows": 400,
+  "selected": 150,
+  "num_mutations": {
+    "1": 10,
+    "2": 65,
+    "3": 40,
+    "4": 30,
+    "5": 5
+  },
+  "source_table": {
+    "universe": 76,
+    "double": 65,
+    "single": 9
+  },
+  "rosetta_cartesian_ddg_mean": {
+    "count": 150.0,
+    "mean": -5.747891111111107,
+    "std": 2.539256987773735,
+    "min": -12.019999999999982,
+    "25%": -7.40925,
+    "50%": -5.901166666666683,
+    "75%": -3.863000000000028,
+    "max": -0.1233333333333348
+  },
+  "foldx_total_energy": {
+    "count": 150.0,
+    "mean": -2.035333754,
+    "std": 1.195780707408068,
+    "min": -5.24677,
+    "25%": -2.9416725,
+    "50%": -2.149715,
+    "75%": -0.924322,
+    "max": 0.136836
+  },
+  "threshold_counts": {
+    "rosetta_ddg_mean_le_0": 150,
+    "rosetta_ddg_mean_le_minus1": 144,
+    "foldx_total_energy_le_0": 149,
+    "foldx_total_energy_le_0p5": 150,
+    "thermompnn_relevant_ddg_nonnull": 75,
+    "thermompnn_relevant_ddg_le_0": 73
+  },
+  "total_masked_positions_for_esm3_large": 405
+}

@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: "GFP Protein Design 2026"
+message: "Please cite this repository and the underlying methods listed in docs/data_sources.md."
+type: software
+version: 0.1.0
+date-released: 2026-06-21
+license: LicenseRef-Proprietary

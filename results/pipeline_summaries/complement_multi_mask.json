@@ -1,0 +1,178 @@
+{
+  "shards": 4,
+  "tasks": 12,
+  "raw_rows": 6068,
+  "ok_rows": 6000,
+  "error_rows": 68,
+  "target_ok_rows": 6000,
+  "unique_ok_sequences": 5690,
+  "unique_non_wt_sequences": 5690,
+  "new_non_wt_unique_candidates": 5652,
+  "wt_ok_rows": 0,
+  "mutation_code_distribution_top20": [
+    [
+      "L18M,F27Y,V29I,L53M,L60I",
+      8
+    ],
+    [
+      "L18M,F27S,V29I,L53M,L60M",
+      7
+    ],
+    [
+      "W57G,L207I,D216E,M218I",
+      7
+    ],
+    [
+      "L18M,F27S,V29I,L53M,L60I",
+      6
+    ],
+    [
+      "W57G,L207I,D216G,M218V",
+      6
+    ],
+    [
+      "L18M,F27S,V29I,L53P,L60I",
+      5
+    ],
+    [
+      "L18M,F27S,V29I,L53M,L60A",
+      5
+    ],
+    [
+      "L18M,F27I,V29I,L53M,L60I",
+      4
+    ],
+    [
+      "V93L,R109K,E111K,T186P,I188L",
+      4
+    ],
+    [
+      "K166T,R168S,V176I,L178E,D180Y",
+      4
+    ],
+    [
+      "F100S,D103E,Y106H,F130L,I136V",
+      4
+    ],
+    [
+      "K162R,N164D,Y182F,Q184H",
+      4
+    ],
+    [
+      "W57G,L207V,D216A,M218A",
+      4
+    ],
+    [
+      "L7K,F8I,V12T,F114M,L119I",
+      3
+    ],
+    [
+      "L7H,F8Y,V12I,F114M,L119I",
+      3
+    ],
+    [
+      "L18M,F27A,V29I,L53M,L60M",
+      3
+    ],
+    [
+      "L18M,F27Y,V29I,L53I,L60M",
+      3
+    ],
+    [
+      "L18M,F27Y,V29I,L53S,L60I",
+      3
+    ],
+    [
+      "L18M,F27A,V29I,L53I,L60I",
+      3
+    ],
+    [
+      "L18M,F27S,V29M,L53M,L60I",
+      3
+    ]
+  ],
+  "num_mutations_distribution": {
+    "4": 1000,
+    "5": 5000
+  },
+  "error_categories": {
+    "daily_credit_limit": 54,
+    "http_500": 14
+  },
+  "group_summary": {
+    "G1": {
+      "raw_rows": 500,
+      "ok_rows": 500,
+      "non_wt_ok_rows": 500
+    },
+    "G10": {
+      "raw_rows": 500,
+      "ok_rows": 500,
+      "non_wt_ok_rows": 500
+    },
+    "G11": {
+      "raw_rows": 503,
+      "ok_rows": 500,
+      "non_wt_ok_rows": 500,
+      "error_rows": 3
+    },
+    "G12": {
+      "raw_rows": 500,
+      "ok_rows": 500,
+      "non_wt_ok_rows": 500
+    },
+    "G2": {
+      "raw_rows": 500,
+      "ok_rows": 500,
+      "non_wt_ok_rows": 500
+    },
+    "G3": {
+      "raw_rows": 500,
+      "ok_rows": 500,
+      "non_wt_ok_rows": 500
+    },
+    "G4": {
+      "raw_rows": 500,
+      "ok_rows": 500,
+      "non_wt_ok_rows": 500
+    },
+    "G5": {
+      "raw_rows": 500,
+      "ok_rows": 500,
+      "non_wt_ok_rows": 500
+    },
+    "G6": {
+      "raw_rows": 500,
+      "ok_rows": 500,
+      "non_wt_ok_rows": 500
+    },
+    "G7": {
+      "raw_rows": 565,
+      "ok_rows": 500,
+      "non_wt_ok_rows": 500,
+      "error_rows": 65
+    },
+    "G8": {
+      "raw_rows": 500,
+      "ok_rows": 500,
+      "non_wt_ok_rows": 500
+    },
+    "G9": {
+      "raw_rows": 500,
+      "ok_rows": 500,
+      "non_wt_ok_rows": 500
+    }
+  },
+  "existing_sequence_sets": {
+    "reference": 1,
+    "outputs_mpnn_total": 86258,
+    "mpnn_universe": 50212,
+    "qiongju_unique": 48670,
+    "esm3_double_unique": 5830,
+    "finale_foldx": 2800,
+    "finale_esm_large": 150,
+    "finale_rosetta": 400,
+    "finale_colabfold": 60,
+    "finale_conservative": 2
+  }
+}

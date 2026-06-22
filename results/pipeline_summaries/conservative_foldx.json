@@ -1,0 +1,50 @@
+{
+  "base_count": 2300,
+  "group_counts": {
+    "100_103_106_130_136": 15,
+    "149_151_200_227_228": 427,
+    "154_156_159_195_196": 11,
+    "162_164_182_184": 272,
+    "166_168_176_178_180": 263,
+    "18_27_29_53_60": 2,
+    "22_54_55_106_130": 2,
+    "40_41_43_221_223": 186,
+    "57_207_216_218": 8,
+    "75_78_226_227_229": 132,
+    "93_109_111_186_188": 64,
+    "foldx_ddg_lt0_single": 56,
+    "foldx_ddg_lt_minus0p5_double": 1362
+  },
+  "input_thermompnn_csv": "outputs_mpnn/thermompnn_d/total_single_double_thermompnn_d.csv",
+  "input_total_csv": "outputs_mpnn/total.csv",
+  "metric_medians": {
+    "esm3_mut_mean_delta_vs_wt": 0.6604005,
+    "esm3_mut_min_delta_vs_wt": -0.1674805,
+    "mlp_full_score": 0.113514185,
+    "mlp_selected_score": 0.122151555,
+    "mpnn_score_only_mean": 1.0984644889831543,
+    "thermompnn_relevant_ddg": -0.485210105
+  },
+  "num_chunks": 8,
+  "num_mutations_counts": {
+    "1": 62,
+    "2": 1412,
+    "3": 516,
+    "4": 775,
+    "5": 35
+  },
+  "repaired_pdb": "foldx/outputs/sfGFP_positionscan_2_232_noCys/2B3P_sfGFP238_core_2_232_mpnn_Repair.pdb",
+  "selected_count": 2800,
+  "selection_rule": "rank-fusion of MLP selected/full, MPNN score-only, ESM3-small mean/min delta, ESM NLL/top1, plus ThermoMPNN-D relevant ddG for single/double mutants; then diversity fill with source/group/mutation-count caps",
+  "source_counts": {
+    "double": 1362,
+    "single": 56,
+    "universe": 1382
+  },
+  "target_count": 2800,
+  "thermompnn_relevant_ddg_counts": {
+    "lte_0": 1116,
+    "lte_minus_0p5": 722,
+    "not_null": 1474
+  }
+}

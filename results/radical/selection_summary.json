@@ -1,0 +1,66 @@
+{
+  "input_csv": "data/selection_input/radical_top100_with_predictions.csv",
+  "target": 2,
+  "input_rows": 100,
+  "passed_filter_rows": 93,
+  "filters": {
+    "rosetta_cartesian_ddg_mean_max": 0.0,
+    "foldx_combo_ddg_max": 0.0,
+    "prediction_mean_plddt_min": 96.0,
+    "prediction_ptm_min": 0.91,
+    "prediction_max_pae_max": 30.5
+  },
+  "score_weights": {
+    "final_selection_score": {
+      "weight": 0.7,
+      "higher_is_better": false
+    },
+    "prediction_mean_plddt": {
+      "weight": 0.18,
+      "higher_is_better": true
+    },
+    "prediction_ptm": {
+      "weight": 0.06,
+      "higher_is_better": true
+    },
+    "prediction_max_pae": {
+      "weight": 0.06,
+      "higher_is_better": false
+    }
+  },
+  "outputs": {
+    "full_csv": "results/radical/final_candidates.csv",
+    "minimal_csv": "results/radical/final_candidates_minimal.csv",
+    "fasta": "results/radical/final_candidates.fasta"
+  },
+  "selected": [
+    {
+      "final_candidate_rank": 1,
+      "final_candidate_id": "radical_final_candidate_01",
+      "final_id": "radical_final_cf003",
+      "variant_id": "A2_G8_G10_top30x30_var000501",
+      "mutation_code": "Q69L,N149K,N164Y,K166T,R168E,F223D,A227G",
+      "final_candidate_score": 0.06838709677419355,
+      "final_selection_score": 0.1840900195694716,
+      "prediction_mean_plddt": 96.281512605042,
+      "prediction_ptm": 0.91,
+      "prediction_max_pae": 28.78,
+      "rosetta_cartesian_ddg_mean": -7.52000000000001,
+      "foldx_combo_ddg": -3.2479
+    },
+    {
+      "final_candidate_rank": 2,
+      "final_candidate_id": "radical_final_candidate_02",
+      "final_id": "radical_final_cf001",
+      "variant_id": "A2_G8_G10_top30x30_var000728",
+      "mutation_code": "Q69L,N149K,N164Y,K166T,R168K,Y200F,F223D,A227D",
+      "final_candidate_score": 0.0810752688172043,
+      "final_selection_score": 0.1380039138943248,
+      "prediction_mean_plddt": 96.2560924369748,
+      "prediction_ptm": 0.91,
+      "prediction_max_pae": 29.91,
+      "rosetta_cartesian_ddg_mean": -12.060333333333348,
+      "foldx_combo_ddg": -3.89997
+    }
+  ]
+}

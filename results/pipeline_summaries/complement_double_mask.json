@@ -1,0 +1,182 @@
+{
+  "shards": 4,
+  "tasks": 112,
+  "raw_rows": 13752,
+  "ok_rows": 13440,
+  "error_rows": 312,
+  "target_ok_rows": 13440,
+  "unique_ok_sequences": 5830,
+  "unique_non_wt_sequences": 5830,
+  "new_non_wt_unique_candidates": 5184,
+  "wt_ok_rows": 0,
+  "mutation_code_distribution_top20": [
+    [
+      "F114M,L119I",
+      71
+    ],
+    [
+      "L18M,V29I",
+      68
+    ],
+    [
+      "E111V,I188V",
+      56
+    ],
+    [
+      "F27L,V29I",
+      52
+    ],
+    [
+      "L18M,L60V",
+      51
+    ],
+    [
+      "V93I,R109K",
+      42
+    ],
+    [
+      "F8Y,L119I",
+      39
+    ],
+    [
+      "E111V,T186I",
+      36
+    ],
+    [
+      "R109K,E111V",
+      36
+    ],
+    [
+      "D103E,I136V",
+      34
+    ],
+    [
+      "V29I,L53I",
+      33
+    ],
+    [
+      "V29I,L60I",
+      33
+    ],
+    [
+      "V93I,T186I",
+      32
+    ],
+    [
+      "R109K,I188L",
+      31
+    ],
+    [
+      "K166T,V176I",
+      31
+    ],
+    [
+      "R109H,E111V",
+      29
+    ],
+    [
+      "V93T,I188L",
+      28
+    ],
+    [
+      "V12A,L119I",
+      27
+    ],
+    [
+      "F27S,L60V",
+      27
+    ],
+    [
+      "N149K,A227S",
+      27
+    ]
+  ],
+  "num_mutations_distribution": {
+    "2": 13440
+  },
+  "error_categories": {
+    "other": 26,
+    "daily_credit_limit": 192,
+    "http_500": 94
+  },
+  "group_summary": {
+    "G1": {
+      "raw_rows": 1213,
+      "ok_rows": 1200,
+      "non_wt_ok_rows": 1200,
+      "error_rows": 13
+    },
+    "G10": {
+      "raw_rows": 1200,
+      "ok_rows": 1200,
+      "non_wt_ok_rows": 1200
+    },
+    "G11": {
+      "raw_rows": 801,
+      "ok_rows": 720,
+      "non_wt_ok_rows": 720,
+      "error_rows": 81
+    },
+    "G12": {
+      "raw_rows": 1229,
+      "ok_rows": 1200,
+      "non_wt_ok_rows": 1200,
+      "error_rows": 29
+    },
+    "G2": {
+      "raw_rows": 1206,
+      "ok_rows": 1200,
+      "non_wt_ok_rows": 1200,
+      "error_rows": 6
+    },
+    "G3": {
+      "raw_rows": 1213,
+      "ok_rows": 1200,
+      "non_wt_ok_rows": 1200,
+      "error_rows": 13
+    },
+    "G4": {
+      "raw_rows": 769,
+      "ok_rows": 720,
+      "non_wt_ok_rows": 720,
+      "error_rows": 49
+    },
+    "G5": {
+      "raw_rows": 1200,
+      "ok_rows": 1200,
+      "non_wt_ok_rows": 1200
+    },
+    "G6": {
+      "raw_rows": 1234,
+      "ok_rows": 1200,
+      "non_wt_ok_rows": 1200,
+      "error_rows": 34
+    },
+    "G7": {
+      "raw_rows": 1209,
+      "ok_rows": 1200,
+      "non_wt_ok_rows": 1200,
+      "error_rows": 9
+    },
+    "G8": {
+      "raw_rows": 1278,
+      "ok_rows": 1200,
+      "non_wt_ok_rows": 1200,
+      "error_rows": 78
+    },
+    "G9": {
+      "raw_rows": 1200,
+      "ok_rows": 1200,
+      "non_wt_ok_rows": 1200
+    }
+  },
+  "existing_sequence_sets": {
+    "reference": 1,
+    "outputs_mpnn_total": 86258,
+    "mpnn_universe": 50212,
+    "qiongju_unique": 48670,
+    "finale_foldx": 2800,
+    "finale_esm_large": 150,
+    "finale_rosetta": 400
+  }
+}

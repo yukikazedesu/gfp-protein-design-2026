@@ -1,0 +1,10 @@
+{
+  "A": {"name": "muGFP-like", "fixed_mutations": ["Q69L", "N164Y", "F223D"], "expansion_patches": ["G4", "G8", "G9", "G10", "G12_without_223"], "status": "large-scale search"},
+  "B": {"name": "mGreenLantern-like", "seed_logic": ["N149K", "A206K", "L221K/F223R", "206/207 interface region"], "status": "seed controls"},
+  "C": {"name": "extra-superfolder-like", "seed_logic": ["N149K", "one or two of F46L/E126K/S208L"], "status": "seed controls"},
+  "D": {"name": "hfYFP/mhYFP-inspired", "seed_regions": [149, 195, 206, "167/175 neighborhood"], "constraints": ["do not mutate 203", "limit YFP spectral drift"], "status": "high-risk seed controls"},
+  "route_A_combination_plans": {
+    "focused": ["G12p+G4 top30x30", "G12p+G8 top30x30", "G12p+G4+G8 top20^3"],
+    "expanded": ["all G4/G8/G9/G10 pairs top30^2", "all triples top20^3", "four-way top10^4"]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "exclude_dirs": [
+    "finale",
+    "finale_conservative",
+    "finale_radical"
+  ],
+  "excluded_existing_csv": "finale_complement/basic_score/finale_complement_basic_score_excluded_existing.csv",
+  "excluded_existing_duplicates": 62,
+  "existing_sequence_count": 70639,
+  "input_rows_total": 14311,
+  "internal_duplicates": 0,
+  "internal_duplicates_csv": "finale_complement/basic_score/finale_complement_basic_score_internal_duplicates.csv",
+  "kept_rows": 14249,
+  "num_mutations_counts": {
+    "1": 3413,
+    "2": 5184,
+    "4": 897,
+    "5": 4755
+  },
+  "output_csv": "finale_complement/basic_score/finale_complement_basic_score_input.csv",
+  "output_fasta": "finale_complement/basic_score/finale_complement_basic_score_input.fasta",
+  "sources": [
+    {
+      "kept": 5184,
+      "label": "esm3_mask_double",
+      "path": "finale_complement/esm3_mask_double_new/esm3_mask_double_nonwt_non_wt_unique_candidates.csv",
+      "rows": 5184
+    },
+    {
+      "kept": 5652,
+      "label": "esm3_mask_multipal",
+      "path": "finale_complement/esm3_mask_multipal/esm3_mask_multipal_nonwt_pilot6000_non_wt_unique_candidates.csv",
+      "rows": 5652
+    },
+    {
+      "kept": 3413,
+      "label": "single_all_positions",
+      "path": "finale_complement/qiongju/single_all_positions.csv",
+      "rows": 3475
+    }
+  ]
+}

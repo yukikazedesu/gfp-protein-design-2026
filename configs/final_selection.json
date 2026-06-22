@@ -1,0 +1,37 @@
+{
+  "routes": {
+    "complement": {
+      "target": 2,
+      "family_weights": {
+        "brightness": 0.35,
+        "sequence_plausibility": 0.25,
+        "stability": 0.30,
+        "structure": 0.10
+      },
+      "filters": {
+        "mean_plddt_min": 95.0,
+        "core_2_232_mean_plddt_min": 97.0,
+        "ptm_min": 0.90,
+        "core_ca_rmsd_to_wt_max": 1.0,
+        "rosetta_ddg_mean_max": 0.0
+      },
+      "diversity_rule": "candidate 2 shares no mutated position with candidate 1"
+    },
+    "radical": {
+      "target": 2,
+      "score_weights": {
+        "pre_colabfold_selection": 0.70,
+        "mean_plddt": 0.18,
+        "ptm": 0.06,
+        "max_pae": 0.06
+      },
+      "filters": {
+        "rosetta_ddg_mean_max": 0.0,
+        "foldx_ddg_max": 0.0,
+        "mean_plddt_min": 96.0,
+        "ptm_min": 0.91,
+        "max_pae_max": 30.5
+      }
+    }
+  }
+}

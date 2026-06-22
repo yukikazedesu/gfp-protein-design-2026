@@ -1,0 +1,156 @@
+{
+  "target_count": 60,
+  "candidate_pool_count": 276,
+  "selected_count": 60,
+  "protected_ids": [
+    "foldx2800_var000425",
+    "foldx2800_var000292"
+  ],
+  "selection_rule": "Filter FoldX<=0.5, reject known Rosetta>0, require completed refold pLDDT>=0.970/pTM>=0.920 when available, keep ESM-large top700 or combo top150 or Rosetta<=-2 within ESM-large top1200; rank-fuse ESM-large, combo, FoldX, Rosetta, ThermoMPNN-D, MPNN, MLP, refold metrics with diversity caps.",
+  "num_mutations": {
+    "1": 1,
+    "2": 28,
+    "3": 11,
+    "4": 18,
+    "5": 2
+  },
+  "source_table": {
+    "double": 27,
+    "single": 1,
+    "universe": 32
+  },
+  "with_rosetta": 60,
+  "with_refold": 60,
+  "top10": [
+    {
+      "colabfold_selected_rank": 1,
+      "esm_large_batch_id": "foldx2800_var000425",
+      "variant_id": "foldx_double_var000424",
+      "mutation_code": "S2G,K166T",
+      "num_mutations": 2,
+      "esm3_large_relative_rank": 17,
+      "esm3_large_combo_relative_rank": 1.0,
+      "foldx_total_energy": -2.2911,
+      "rosetta_ddg_mean": -4.51299999999992,
+      "refold_mean_plddt": 0.977921,
+      "refold_ptm": 0.938505
+    },
+    {
+      "colabfold_selected_rank": 2,
+      "esm_large_batch_id": "foldx2800_var000292",
+      "variant_id": "93_109_111_186_188_var000211",
+      "mutation_code": "V93I,R109K,E111V",
+      "num_mutations": 3,
+      "esm3_large_relative_rank": 18,
+      "esm3_large_combo_relative_rank": 50.0,
+      "foldx_total_energy": -2.58208,
+      "rosetta_ddg_mean": -4.105666666666707,
+      "refold_mean_plddt": 0.982738,
+      "refold_ptm": 0.942137
+    },
+    {
+      "colabfold_selected_rank": 3,
+      "esm_large_batch_id": "foldx2800_var000260",
+      "variant_id": "foldx_double_var000166",
+      "mutation_code": "S2A,K166T",
+      "num_mutations": 2,
+      "esm3_large_relative_rank": 211,
+      "esm3_large_combo_relative_rank": 9.0,
+      "foldx_total_energy": -2.65406,
+      "rosetta_ddg_mean": -5.936000000000036,
+      "refold_mean_plddt": 0.989019,
+      "refold_ptm": 0.948279
+    },
+    {
+      "colabfold_selected_rank": 4,
+      "esm_large_batch_id": "foldx2800_var000369",
+      "variant_id": "foldx_double_var001198",
+      "mutation_code": "S2T,K166T",
+      "num_mutations": 2,
+      "esm3_large_relative_rank": 342,
+      "esm3_large_combo_relative_rank": 13.0,
+      "foldx_total_energy": -2.41909,
+      "rosetta_ddg_mean": -6.10233333333332,
+      "refold_mean_plddt": 0.983772,
+      "refold_ptm": 0.941524
+    },
+    {
+      "colabfold_selected_rank": 5,
+      "esm_large_batch_id": "foldx2800_var000073",
+      "variant_id": "foldx_double_var030086",
+      "mutation_code": "K166T,T186I",
+      "num_mutations": 2,
+      "esm3_large_relative_rank": 385,
+      "esm3_large_combo_relative_rank": 28.0,
+      "foldx_total_energy": -3.28299,
+      "rosetta_ddg_mean": -6.764333333333298,
+      "refold_mean_plddt": 0.987267,
+      "refold_ptm": 0.944498
+    },
+    {
+      "colabfold_selected_rank": 6,
+      "esm_large_batch_id": "foldx2800_var000631",
+      "variant_id": "foldx_double_var030061",
+      "mutation_code": "K166T,E172K",
+      "num_mutations": 2,
+      "esm3_large_relative_rank": 242,
+      "esm3_large_combo_relative_rank": 29.0,
+      "foldx_total_energy": -1.96261,
+      "rosetta_ddg_mean": -6.17033333333336,
+      "refold_mean_plddt": 0.974477,
+      "refold_ptm": 0.935529
+    },
+    {
+      "colabfold_selected_rank": 7,
+      "esm_large_batch_id": "foldx2800_var000400",
+      "variant_id": "foldx_double_var001704",
+      "mutation_code": "E5A,K166T",
+      "num_mutations": 2,
+      "esm3_large_relative_rank": 177,
+      "esm3_large_combo_relative_rank": 7.0,
+      "foldx_total_energy": -2.34548,
+      "rosetta_ddg_mean": -2.4043333333333408,
+      "refold_mean_plddt": 0.976221,
+      "refold_ptm": 0.931849
+    },
+    {
+      "colabfold_selected_rank": 8,
+      "esm_large_batch_id": "foldx2800_var000713",
+      "variant_id": "foldx_double_var029676",
+      "mutation_code": "K162R,K166T",
+      "num_mutations": 2,
+      "esm3_large_relative_rank": 64,
+      "esm3_large_combo_relative_rank": 17.0,
+      "foldx_total_energy": -1.84956,
+      "rosetta_ddg_mean": -2.0703333333333376,
+      "refold_mean_plddt": 0.989188,
+      "refold_ptm": 0.953108
+    },
+    {
+      "colabfold_selected_rank": 9,
+      "esm_large_batch_id": "foldx2800_var000506",
+      "variant_id": "foldx_double_var000103",
+      "mutation_code": "S2A,E111V",
+      "num_mutations": 2,
+      "esm3_large_relative_rank": 308,
+      "esm3_large_combo_relative_rank": 16.0,
+      "foldx_total_energy": -2.14326,
+      "rosetta_ddg_mean": -5.563333333333276,
+      "refold_mean_plddt": 0.976445,
+      "refold_ptm": 0.93319
+    },
+    {
+      "colabfold_selected_rank": 10,
+      "esm_large_batch_id": "foldx2800_var000963",
+      "variant_id": "foldx_double_var005637",
+      "mutation_code": "V16I,K166T",
+      "num_mutations": 2,
+      "esm3_large_relative_rank": 50,
+      "esm3_large_combo_relative_rank": 15.0,
+      "foldx_total_energy": -1.48731,
+      "rosetta_ddg_mean": -5.0123333333334585,
+      "refold_mean_plddt": 0.977453,
+      "refold_ptm": 0.932496
+    }
+  ]
+}

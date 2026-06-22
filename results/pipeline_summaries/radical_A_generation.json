@@ -1,0 +1,43 @@
+{
+  "exclusion_csv": "original_data/Exclusion_List_new.csv",
+  "exclusion_unique_sequences": 135414,
+  "outputs": [
+    {
+      "input_csv": "finale_radical/A/route_A_single_group_blocks_ranked.csv",
+      "output_csv": "finale_radical/A/raw_data/route_A_first_batch_blocks_raw.csv",
+      "output_fasta": "finale_radical/A/raw_data/route_A_first_batch_blocks_raw.fasta",
+      "candidate_stage": "first_batch_single_group_block",
+      "input_rows": 10623,
+      "input_unique_sequences": 10623,
+      "duplicate_rows_removed": 0,
+      "exclusion_rows_removed": 0,
+      "output_rows": 10623,
+      "output_unique_sequences": 10623
+    },
+    {
+      "input_csv": "finale_radical/A/route_A_second_batch_combos.csv",
+      "output_csv": "finale_radical/A/raw_data/route_A_second_batch_combos_raw.csv",
+      "output_fasta": "finale_radical/A/raw_data/route_A_second_batch_combos_raw.fasta",
+      "candidate_stage": "second_batch_block_combo",
+      "input_rows": 57200,
+      "input_unique_sequences": 57200,
+      "duplicate_rows_removed": 0,
+      "exclusion_rows_removed": 0,
+      "output_rows": 57200,
+      "output_unique_sequences": 57200
+    }
+  ],
+  "candidate_universe": {
+    "output_csv": "finale_radical/A/raw_data/route_A_radical_candidate_universe.csv",
+    "output_fasta": "finale_radical/A/raw_data/route_A_radical_candidate_universe.fasta",
+    "input_rows": 67823,
+    "input_unique_sequences": 67823,
+    "duplicate_rows_removed": 0,
+    "output_rows": 67823,
+    "output_unique_sequences": 67823,
+    "candidate_stage_counts": {
+      "first_batch_single_group_block": 10623,
+      "second_batch_block_combo": 57200
+    }
+  }
+}

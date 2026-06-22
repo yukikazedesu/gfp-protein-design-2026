@@ -1,0 +1,7 @@
+name: gfp-design-core
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas>=2.0,<4
+  - pip

@@ -1,0 +1,40 @@
+{
+  "target": 400,
+  "selected": 400,
+  "foldx_input_rows": 2800,
+  "foldx_total_energy": {
+    "count": 400.0,
+    "mean": -1.6537134297,
+    "std": 1.2398881305423823,
+    "min": -5.24677,
+    "25%": -2.6379325,
+    "50%": -1.770985,
+    "75%": -0.652067,
+    "max": 0.983363
+  },
+  "foldx_threshold_counts": {
+    "<=-2": 182,
+    "<=-1": 253,
+    "<=-0.5": 311,
+    "<=0": 361,
+    "<=0.5": 394,
+    "<=1": 400
+  },
+  "num_mutations": {
+    "1": 25,
+    "2": 175,
+    "3": 100,
+    "4": 90,
+    "5": 10
+  },
+  "source_table": {
+    "universe": 203,
+    "double": 175,
+    "single": 22
+  },
+  "thermompnn_relevant_ddg_nonnull": 200,
+  "thermompnn_relevant_ddg_le_0": 181,
+  "chunks": 8,
+  "pdb": "finale/foldx/2B3P_sfGFP238_core_2_232_mpnn_Repair.pdb",
+  "rosetta_pose_position_rule": "sfGFP full position - 1; PDB sequence matches sfGFP positions 2-232"
+}

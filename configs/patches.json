@@ -1,0 +1,14 @@
+{
+  "G1": {"positions": [7, 8, 12, 114, 119], "description": "N-terminal barrel hydrophobic/aromatic patch", "legacy_candidate_aas": {"7": "LYNHMK", "8": "LFMYV", "12": "VITKR", "114": "FLMYP", "119": "LVMIF"}},
+  "G2": {"positions": [18, 27, 29, 53, 60], "description": "Surface hydrophobic band", "legacy_candidate_aas": {"18": "LMVCA", "27": "FYWKQ", "29": "VILHD", "53": "LMACIS", "60": "LIMFY"}},
+  "G3": {"positions": [22, 54, 55, 106, 130], "description": "Contact patch linking 22/54/55 with 106/130", "legacy_candidate_aas": {"22": "VIFAL", "54": "PCSHT", "55": "VIGALPW", "106": "YFLMI", "130": "FYKPGI"}},
+  "G4": {"positions": [57, 207, 216, 218], "description": "Outer cross-strand patch", "legacy_candidate_aas": {"57": "WYFHM", "207": "LMIVP", "216": "DEHPCY", "218": "MLCFQA"}},
+  "G5": {"positions": [75, 78, 226, 227, 229], "description": "C-terminal cap region", "legacy_candidate_aas": {"75": "PDSEA", "78": "MQILS", "226": "AVGST", "227": "GADSN", "229": "IVLMK"}},
+  "G6": {"positions": [93, 109, 111, 186, 188], "description": "Charged/polar surface patch", "legacy_candidate_aas": {"93": "IVLTY", "109": "RKTVH", "111": "EVITLH", "186": "TVIEQ", "188": "IVLKMT"}},
+  "G7": {"positions": [100, 103, 106, 130, 136], "description": "Mid-barrel aromatic/hydrophobic edge", "legacy_candidate_aas": {"100": "FYIVW", "103": "DNTICH", "106": "YFLMI", "130": "FYKPGI", "136": "IVLGTDY"}},
+  "G8": {"positions": [149, 151, 200, 227, 228], "description": "Lower cap region; position 151 is constrained conservatively", "legacy_candidate_aas": {"149": "NKDTRQ", "151": "NYHDF", "200": "YFWLHI", "227": "GADSN", "228": "GNHWY"}},
+  "G9": {"positions": [154, 156, 159, 195, 196], "description": "Local barrel-side rearrangement", "legacy_candidate_aas": {"154": "APSEQK", "156": "EKPAVQ", "159": "NKGDH", "195": "LQMPNA", "196": "PSQCNT"}},
+  "G10": {"positions": [166, 168, 176, 178, 180], "description": "Mixed charged/hydrophobic surface patch", "legacy_candidate_aas": {"166": "TVIQS", "168": "EQKSA", "176": "VITEQ", "178": "EYLIFV", "180": "DENYHS"}},
+  "G11": {"positions": [162, 164, 182, 184], "description": "Chromophore-adjacent shell; high risk", "legacy_candidate_aas": {"162": "TKSRNL", "164": "TKENQ", "182": "EKDQTY", "184": "VITLQ"}},
+  "G12": {"positions": [40, 41, 43, 221, 223], "description": "N/C-terminal barrel contact region", "legacy_candidate_aas": {"40": "GMWYI", "41": "KRFYLHQ", "43": "TSEKRH", "221": "EDQKN", "223": "YNHFQE"}}
+}
